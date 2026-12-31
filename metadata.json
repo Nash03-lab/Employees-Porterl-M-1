@@ -1,0 +1,6 @@
+{
+  "name": "NexusVett Network",
+  "description": "Global Video Data Collection Partnership operations hub with country-mapped Excel workbooks, outreach tracking, INR payroll calculation, and admin oversight.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
